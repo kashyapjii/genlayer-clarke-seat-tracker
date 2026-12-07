@@ -112,7 +112,7 @@ function renderTable() {
       <td class="num">${r.pool === 'none' ? '–' : fmtPct(r.poolShare * 100, 3)}</td>
     </tr>`;
   }).join('') || '<tr><td colspan="9" class="muted">No validator in the snapshot matches.</td></tr>';
-  $('#tblNote').textContent = `${list.length} of ${rows.length} shown. "Est. share of pool" = estimated points ÷ total estimated points of validators in the same pool (full-seat pool or draw pool). Estimates only.`;
+  $('#tblNote').textContent = `${list.length} of ${rows.length} shown. "Est. pool share" = estimated points ÷ total estimated points of validators in the same pool (full-seat pool or draw pool). Estimates only.`;
   maybeLookup(q);
 }
 
