@@ -21,7 +21,7 @@ Read-only: no wallet, no keys, no transactions.
 | Part | How |
 |---|---|
 | Full validator table | `.github/workflows/pages.yml` runs **hourly** (GitHub Actions cron), executes `scripts/fetch-clarke.mjs` (viem, read-only `eth_call` + `eth_getLogs` against `https://rpc.testnet-chain.genlayer.com/`), writes `site/data/clarke.json` and deploys `site/` to GitHub Pages. If the public RPC rate-limits, the last committed snapshot is deployed instead. |
-| Epoch, block, countdown, address lookup | Read **client-side** from the Clarke RPC with viem loaded from a CDN (`esm.sh`), refreshed every 60 s. |
+| Epoch, block, countdown, address lookup | Read **client-side** from the Clarke RPC (CORS-open) with viem, refreshed every 60 s. viem is a self-hosted esbuild bundle (`site/js/vendor/viem.min.js`, rebuild with `npm run build:viem`) with a jsDelivr CDN fallback. Calls are JSON-RPC batched to stay under the public RPC rate limit. |
 
 A cron snapshot is used for the table because reading ~85 validators × 4 calls from every visitor's browser would hit the public RPC's rate limit.
 

@@ -7,10 +7,13 @@
   "scripts": {
     "fetch": "node scripts/fetch-clarke.mjs",
     "test": "node --test test/*.test.mjs",
-    "serve": "npx --yes http-server site -p 8080"
+    "serve": "npx --yes http-server site -p 8080",
+    "build:viem": "npx --yes esbuild@0.24.0 scripts/viem-entry.js --bundle --format=esm --minify --target=es2020 --outfile=site/js/vendor/viem.min.js"
   },
   "dependencies": {
     "viem": "2.37.2"
   },
-  "engines": { "node": ">=20" }
+  "engines": {
+    "node": ">=20"
+  }
 }

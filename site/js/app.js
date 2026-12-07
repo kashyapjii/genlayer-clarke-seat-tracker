@@ -17,6 +17,7 @@ let rows = [];
 let sortKey = 'self', sortDir = -1;
 let nextEpochAt = null; // unix seconds
 let live = null; // { client, stakingAbi, walletAbi, viem }
+let liveError = '';
 
 function setStatus(text, ok) { const el = $('#status'); el.textContent = text; el.classList.toggle('live', !!ok); }
 
@@ -54,6 +55,7 @@ function renderEpoch(ep, block) {
   $('#epochNum').textContent = ep.current;
   const started = new Date(ep.start * 1000);
   $('#epochMeta').innerHTML = `Started ${started.toLocaleString()} · min duration ${fmt(ep.minDurationS / 3600)} h · finalized ${ep.finalized} · active set ${fmt(ep.activeValidators)} · block ${fmt(block.number)}`;
+  $('#epochNote').textContent = ep.current === 0 ? 'Clarke is still in epoch 0: no validator is in the active consensus set yet, so an active set of 0 is expected until the first epoch advance.' : '';
   $('#nextAt').textContent = `Earliest start (estimate: start + min duration): ${new Date(nextEpochAt * 1000).toLocaleString()}`;
 }
 
@@ -107,7 +109,7 @@ function renderTable() {
       <td class="num">${fmt(r.daysSinceJoin, 1)}</td>
       <td class="num">${fmt(r.pointsPerDay)}</td>
       <td class="num">${fmt(r.points)}</td>
-      <td class="num">${r.pool === 'none' ? '–' : fmtPct(r.poolShare * 100, 3)} <span class="muted small">${r.pool === 'seat' ? 'seat' : r.pool === 'draw' ? 'draw' : ''}</span></td>
+      <td class="num">${r.pool === 'none' ? '–' : fmtPct(r.poolShare * 100, 3)}</td>
     </tr>`;
   }).join('') || '<tr><td colspan="9" class="muted">No validator in the snapshot matches.</td></tr>';
   $('#tblNote').textContent = `${list.length} of ${rows.length} shown. "Est. share of pool" = estimated points ÷ total estimated points of validators in the same pool (full-seat pool or draw pool). Estimates only.`;
@@ -116,12 +118,14 @@ function renderTable() {
 
 // ---- live chain reads (browser → Clarke RPC) ----
 async function initLive() {
-  const viem = await import('https://esm.sh/viem@2.37.2');
+  let viem;
+  try { viem = await import('./vendor/viem.min.js'); } // self-hosted esbuild bundle of viem 2.37.2 (see scripts/viem-entry.js)
+  catch { viem = await import('https://cdn.jsdelivr.net/npm/viem@2.37.2/+esm'); } // CDN fallback
   const [stakingAbi, walletAbi] = await Promise.all([
     fetch('./abi/staking.json').then((r) => r.json()),
     fetch('./abi/validator-wallet.json').then((r) => r.json()),
   ]);
-  const client = viem.createPublicClient({ transport: viem.http(RPC, { retryCount: 3, retryDelay: 1500 }) });
+  const client = viem.createPublicClient({ transport: viem.http(RPC, { batch: true, retryCount: 3, retryDelay: 1500, timeout: 20000 }) });
   live = { viem, client, stakingAbi, walletAbi };
   await refreshLive();
   setInterval(refreshLive, 60000);
@@ -144,6 +148,7 @@ async function refreshLive() {
     setStatus(`Live · block ${fmt(Number(block))} · ${fmt(Number(joined))} joined${diff > 0 ? ` (+${diff} since snapshot)` : ''}`, true);
   } catch (e) {
     console.warn('live read failed', e);
+    if (data) setStatus(`Snapshot · live RPC read failed (${e.shortMessage || e.message || 'error'}), retrying in 60 s`, false);
   }
 }
 
@@ -155,7 +160,10 @@ async function maybeLookup(q) {
   if (q === lastLookup) return;
   lastLookup = q;
   box.classList.remove('hidden');
-  if (!live) { box.innerHTML = 'Live reader still loading…'; setTimeout(() => { lastLookup = ''; maybeLookup(q); }, 1500); return; }
+  if (!live) {
+    if (liveError) { box.innerHTML = `Live reader unavailable (${esc(liveError)}). Snapshot data for this address is shown in the table.`; return; }
+    box.innerHTML = 'Live reader loading…'; setTimeout(() => { if (lastLookup === q) { lastLookup = ''; maybeLookup(q); } }, 1500); return;
+  }
   box.innerHTML = `Reading <code>${q}</code> live from Clarke…`;
   try {
     const addr = live.viem.getAddress(q);
@@ -192,4 +200,4 @@ if (HIGHLIGHT) $('#q').value = '';
 setInterval(tick, 1000);
 
 loadSnapshot().then(tick).catch((e) => setStatus(`Snapshot failed: ${e.message}`, false));
-initLive().catch((e) => console.warn('live reader unavailable', e));
+initLive().catch((e) => { liveError = e.message || String(e); console.warn('live reader unavailable', e); });
