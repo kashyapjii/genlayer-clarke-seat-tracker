@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>GenLayer Clarke Seat Tracker</title>
+<meta name="description" content="Pre-mainnet seat economics on GenLayer Testnet Clarke: self-stake vs the 42,000 GEN seat line, estimated Staking Points and draw weight for every validator." />
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <span class="dot"></span>
+      <div>
+        <h1>GenLayer Clarke Seat Tracker</h1>
+        <p class="sub">Pre-mainnet seat economics on Testnet Clarke (chain 4221). Who is over the 42k GEN line, who is in the draw, and how the points stack up.</p>
+      </div>
+    </div>
+    <div class="status" id="status">Loading snapshot…</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="kpis" id="kpis"></section>
+
+  <section class="card epoch">
+    <div>
+      <h2>Epoch <span id="epochNum">–</span></h2>
+      <p class="muted" id="epochMeta">–</p>
+    </div>
+    <div class="countdown">
+      <div class="label">Next epoch can start in</div>
+      <div class="big" id="countdown">–</div>
+      <div class="muted small" id="nextAt">–</div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Self-stake distribution</h2>
+    <p class="muted small">Validators bucketed by self-stake (active + pending self deposits − pending withdrawals). Delegated GEN is not counted toward the line.</p>
+    <div id="dist" class="dist"></div>
+  </section>
+
+  <section class="card">
+    <div class="tablehead">
+      <h2>Validators</h2>
+      <div class="controls">
+        <input id="q" type="search" placeholder="Search address or moniker (0x…)" autocomplete="off" spellcheck="false" />
+        <select id="pool">
+          <option value="all">All pools</option>
+          <option value="seat">At / above 42k (full-seat pool)</option>
+          <option value="draw">Below 42k (draw pool)</option>
+          <option value="none">Zero stake / banned</option>
+        </select>
+      </div>
+    </div>
+    <div id="lookup" class="lookup hidden"></div>
+    <div class="tablewrap">
+      <table id="tbl">
+        <thead>
+          <tr>
+            <th data-k="rank">#</th>
+            <th data-k="moniker">Validator</th>
+            <th data-k="self" class="num">Self-stake (GEN)</th>
+            <th data-k="delegated" class="num">Delegated (GEN)</th>
+            <th data-k="pct" class="num">% to 42k line</th>
+            <th data-k="daysSinceJoin" class="num">Days since join*</th>
+            <th data-k="pointsPerDay" class="num">Est. pts / day</th>
+            <th data-k="points" class="num">Est. points to date</th>
+            <th data-k="poolShare" class="num">Est. share of pool</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="muted small" id="tblNote"></p>
+  </section>
+
+  <section class="card formulas">
+    <h2>Rules used &amp; formulas (all outputs are estimates)</h2>
+    <div class="grid2">
+      <div>
+        <h3>Published rules</h3>
+        <ul>
+          <li><b>Full seat:</b> 42,000 GEN self-stake per seat (read live from <code>validatorMinStake()</code>).</li>
+          <li><b>Staking Points:</b> 1 point per GEN per day staked. Seats in the program are split by share of points.</li>
+          <li><b>Below 42k:</b> a smaller set of seats is allocated by a random draw weighted by Staking Points.</li>
+          <li><b>Foundation delegation:</b> activates after 30 days of running a Clarke node (N nodes for N seats).</li>
+          <li><b>This tracker</b> counts self-stake only; delegated GEN is shown but never counted toward the line.</li>
+        </ul>
+        <p class="muted small">Sources: <a href="https://x.com/GenLayer/article/2125984521577193484" target="_blank" rel="noopener">GenLayer, “Testnet Clarke and Pre-Mainnet Staking” (2026-11-26)</a> · <a href="https://docs.genlayer.com/understand-genlayer-protocol/core-concepts/optimistic-democracy/staking" target="_blank" rel="noopener">docs.genlayer.com – Staking</a></p>
+      </div>
+      <div>
+        <h3>Formulas</h3>
+        <pre>self      = vStake + vDeposit − vWithdrawal
+pct       = min(100, self / 42000 × 100)
+gap       = max(0, 42000 − self)
+pts/day   = self × 1
+points    ≈ Σ deposit_i × days_since_i × 1
+            × min(1, self / Σ deposit_i)
+pool      = self ≥ 42000 → full-seat pool
+            0 &lt; self &lt; 42000 → draw pool
+share     = points / Σ points in same pool
+countdown = epoch.start + minDuration − now</pre>
+      </div>
+    </div>
+    <div class="warn">
+      <b>Read this before using the numbers.</b> Official Staking Points accrue on GEN staked in the Pre-Mainnet Staking program from THE DAY, and the seat split uses a snapshot near mainnet. This page applies the same 1 point/GEN/day rule to <i>Clarke testnet</i> self-stake since each validator's on-chain deposits, as an illustration of relative position only. It is not an official leaderboard and not a prediction of who gets a seat. *Days since join is an upper-bound proxy for node uptime, not measured uptime.
+    </div>
+  </section>
+</main>
+
+<footer class="wrap muted small">
+  Read-only. Snapshot by a GitHub Actions cron from the Clarke RPC; epoch, block and address lookups are read live in your browser.
+  Staking contract <a id="stakingLink" target="_blank" rel="noopener"></a> · Consensus main <a id="consensusLink" target="_blank" rel="noopener"></a> ·
+  <a href="https://github.com/kashyapjii/genlayer-clarke-seat-tracker" target="_blank" rel="noopener">Source (MIT)</a>
+</footer>
+
+<script type="module" src="./js/app.js"></script>
+</body>
+</html>

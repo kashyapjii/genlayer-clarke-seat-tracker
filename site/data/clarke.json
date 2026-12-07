@@ -1,0 +1,2557 @@
+{
+ "generatedAt": "2026-12-07T06:20:49.481Z",
+ "chain": {
+  "id": 4221,
+  "name": "GenLayer Testnet Clarke",
+  "rpc": "https://rpc.testnet-chain.genlayer.com/",
+  "explorer": "https://scan.testnet-chain.genlayer.com"
+ },
+ "contracts": {
+  "staking": "0x711d111510Af2Bb35c3929b709677a1E9f8ffce2",
+  "consensusMain": "0xa44222E0beDaB12329557499ae6E555b1c9D02ee"
+ },
+ "block": {
+  "number": 865930,
+  "timestamp": 1796624292
+ },
+ "epoch": {
+  "current": 0,
+  "finalized": 0,
+  "activeValidators": 0,
+  "start": 1795698324,
+  "minDurationS": 1209600,
+  "nextEpochEarliest": 1796907924,
+  "weight": "0",
+  "slashedGen": 0
+ },
+ "params": {
+  "validatorMinStake": 42000,
+  "delegatorMinStake": 42,
+  "pointsPerGenPerDay": 1,
+  "delegationUptimeDays": 30
+ },
+ "totals": {
+  "validators": 84,
+  "selfStake": 1478735.9999549622,
+  "delegated": 42,
+  "atOrAboveLine": 35,
+  "fullSeatsBackable": 35,
+  "drawPool": 49,
+  "banned": 0,
+  "estPointsTotal": 10924087.69748494,
+  "poolPoints": {
+   "seat": 10912365.573078701,
+   "draw": 11722.124406246225
+  }
+ },
+ "validators": [
+  {
+   "address": "0x163deaa25d563c1980d0ab74121e676b47a48b1e",
+   "moniker": "Synergy_Nodes",
+   "twitter": "@SynergyNodes",
+   "website": "https://synergynodes.com",
+   "vStake": 43000,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 42,
+   "self": 43000,
+   "delegated": 42,
+   "delegators": 1,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796006850,
+   "daysSinceJoin": 7.146319444444444,
+   "selfDeposits": [
+    {
+     "amount": 43000,
+     "timestamp": 1796006850
+    }
+   ],
+   "exitEvents": 0,
+   "points": 307291.73611111107,
+   "pointsPerDay": 43000,
+   "pool": "seat",
+   "poolShare": 0.02815995615737193
+  },
+  {
+   "address": "0x9e298c09238737e61e851d2e773b9797c47551b3",
+   "moniker": "Coinage x DAIC",
+   "twitter": "coinage_x_daic",
+   "website": "https://daic.capital/",
+   "vStake": 43000,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 43000,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796603979,
+   "daysSinceJoin": 0.23510416666666667,
+   "selfDeposits": [
+    {
+     "amount": 43000,
+     "timestamp": 1796603979
+    }
+   ],
+   "exitEvents": 0,
+   "points": 10109.479166666666,
+   "pointsPerDay": 43000,
+   "pool": "seat",
+   "poolShare": 0.0009264241652247435
+  },
+  {
+   "address": "0x827427548fc0db4056f858098f116cbc17185165",
+   "moniker": "Ethernodes",
+   "twitter": "",
+   "website": "https://ethernodes.io/",
+   "vStake": 42700,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 42700,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796041715,
+   "daysSinceJoin": 6.742789351851852,
+   "selfDeposits": [
+    {
+     "amount": 42700,
+     "timestamp": 1796041715
+    }
+   ],
+   "exitEvents": 0,
+   "points": 287917.10532407404,
+   "pointsPerDay": 42700,
+   "pool": "seat",
+   "poolShare": 0.0263844812928902
+  },
+  {
+   "address": "0xea450a4d4c0f34275dd3457921e7444acf287be2",
+   "moniker": "Vicky_Pulsican",
+   "twitter": "https://x.com/Vicky_Pulsican",
+   "website": "https://gl1infra.online",
+   "vStake": 42485,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 42485,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1795873518,
+   "daysSinceJoin": 8.68951388888889,
+   "selfDeposits": [
+    {
+     "amount": 85,
+     "timestamp": 1795873518
+    },
+    {
+     "amount": 42400,
+     "timestamp": 1796046536
+    }
+   ],
+   "exitEvents": 0,
+   "points": 284267.01608796295,
+   "pointsPerDay": 42485,
+   "pool": "seat",
+   "poolShare": 0.026049990186294943
+  },
+  {
+   "address": "0x16a9a54b0b965a7f3fb45884f8031c8a0210a1e1",
+   "moniker": "validatorsg",
+   "twitter": "advalidator",
+   "website": "https://www.validatorsg.com",
+   "vStake": 42370,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 42370,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1795832390,
+   "daysSinceJoin": 9.165532407407408,
+   "selfDeposits": [
+    {
+     "amount": 70,
+     "timestamp": 1795832390
+    },
+    {
+     "amount": 42300,
+     "timestamp": 1796125812
+    }
+   ],
+   "exitEvents": 0,
+   "points": 244689.08726851855,
+   "pointsPerDay": 42370,
+   "pool": "seat",
+   "poolShare": 0.022423102088164785
+  },
+  {
+   "address": "0x3003cb29e447e63154edc54806bc17dacff3199b",
+   "moniker": "5ElementsNodes",
+   "twitter": "",
+   "website": "https://www.5elementsnodes.com/",
+   "vStake": 42222,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 42222,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1795788319,
+   "daysSinceJoin": 9.675613425925926,
+   "selfDeposits": [
+    {
+     "amount": 42222,
+     "timestamp": 1795788319
+    }
+   ],
+   "exitEvents": 0,
+   "points": 408523.7500694444,
+   "pointsPerDay": 42222,
+   "pool": "seat",
+   "poolShare": 0.03743677274497575
+  },
+  {
+   "address": "0xaaf819a729ef93e81aa5d72641423cea8c86109d",
+   "moniker": "oceanus",
+   "twitter": "",
+   "website": "https://www.oceanus.li/",
+   "vStake": 42109,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 42109,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1795739198,
+   "daysSinceJoin": 10.244143518518518,
+   "selfDeposits": [
+    {
+     "amount": 99,
+     "timestamp": 1795739198
+    },
+    {
+     "amount": 42010,
+     "timestamp": 1796600825
+    }
+   ],
+   "exitEvents": 0,
+   "points": 12424.455740740741,
+   "pointsPerDay": 42109,
+   "pool": "seat",
+   "poolShare": 0.001138566670767742
+  },
+  {
+   "address": "0xba10fc68b3402d85bdcb7fe0d05e250ddd94673f",
+   "moniker": "Brilliant Nodes",
+   "twitter": "brilliantnodes",
+   "website": "https://brilliantnodes.com",
+   "vStake": 42080,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 42080,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796138880,
+   "daysSinceJoin": 5.618194444444445,
+   "selfDeposits": [
+    {
+     "amount": 80,
+     "timestamp": 1796138880
+    },
+    {
+     "amount": 42000,
+     "timestamp": 1796154426
+    }
+   ],
+   "exitEvents": 0,
+   "points": 228856.5388888889,
+   "pointsPerDay": 42080,
+   "pool": "seat",
+   "poolShare": 0.020972220675367432
+  },
+  {
+   "address": "0xcc6085b9821c89a1a4a8ca96146700b945b8f5ba",
+   "moniker": "Chainbase",
+   "twitter": "ChainbaseVA",
+   "website": "https://chainbase.com",
+   "vStake": 42050,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 42050,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796090338,
+   "daysSinceJoin": 6.180023148148148,
+   "selfDeposits": [
+    {
+     "amount": 42050,
+     "timestamp": 1796090338
+    }
+   ],
+   "exitEvents": 0,
+   "points": 259869.97337962964,
+   "pointsPerDay": 42050,
+   "pool": "seat",
+   "poolShare": 0.02381426571895104
+  },
+  {
+   "address": "0x0c1200dedb4b2663a9ff082effc7183ba652d261",
+   "moniker": "ForeignRiches Capital | I",
+   "twitter": "",
+   "website": "https://foreignriches.com/validators/",
+   "vStake": 42050,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 42050,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796050508,
+   "daysSinceJoin": 6.641018518518519,
+   "selfDeposits": [
+    {
+     "amount": 50,
+     "timestamp": 1796050508
+    },
+    {
+     "amount": 42000,
+     "timestamp": 1796155595
+    }
+   ],
+   "exitEvents": 0,
+   "points": 228170.87037037036,
+   "pointsPerDay": 42050,
+   "pool": "seat",
+   "poolShare": 0.020909386589217486
+  },
+  {
+   "address": "0xd97886c8eb9a33b2cb2c180af27cb1dc49f6b201",
+   "moniker": "Deket Infrastructure",
+   "twitter": "",
+   "website": "",
+   "vStake": 42050,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 42050,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796161196,
+   "daysSinceJoin": 5.359907407407407,
+   "selfDeposits": [
+    {
+     "amount": 50,
+     "timestamp": 1796161196
+    },
+    {
+     "amount": 42000,
+     "timestamp": 1796231908
+    }
+   ],
+   "exitEvents": 0,
+   "points": 191010.21759259258,
+   "pointsPerDay": 42050,
+   "pool": "seat",
+   "poolShare": 0.017504015633770867
+  },
+  {
+   "address": "0xa51682ad7173e63192039861beb1987874c903ce",
+   "moniker": "ITRocket",
+   "twitter": "itrocket_team",
+   "website": "https://itrocket.net/",
+   "vStake": 42010,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 42010,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1795802429,
+   "daysSinceJoin": 9.51230324074074,
+   "selfDeposits": [
+    {
+     "amount": 42000,
+     "timestamp": 1795802429
+    },
+    {
+     "amount": 10,
+     "timestamp": 1795802904
+    }
+   ],
+   "exitEvents": 0,
+   "points": 399611.8041666667,
+   "pointsPerDay": 42010,
+   "pool": "seat",
+   "poolShare": 0.03662008952050938
+  },
+  {
+   "address": "0x639b6264c259340ab64ebeed44911e147c6d1762",
+   "moniker": "VladimirSkalp",
+   "twitter": "",
+   "website": "",
+   "vStake": 42005,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 42005,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796074363,
+   "daysSinceJoin": 6.364918981481481,
+   "selfDeposits": [
+    {
+     "amount": 105,
+     "timestamp": 1796074363
+    },
+    {
+     "amount": 41900,
+     "timestamp": 1796126238
+    }
+   ],
+   "exitEvents": 0,
+   "points": 242201.4484375,
+   "pointsPerDay": 42005,
+   "pool": "seat",
+   "poolShare": 0.022195136958664756
+  },
+  {
+   "address": "0x906d6f7d9b0dddc80262b250bde46c85c1bfa8de",
+   "moniker": "ValidatorVN",
+   "twitter": "",
+   "website": "",
+   "vStake": 42001,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 42001,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1795743004,
+   "daysSinceJoin": 10.200092592592593,
+   "selfDeposits": [
+    {
+     "amount": 42001,
+     "timestamp": 1795743004
+    }
+   ],
+   "exitEvents": 0,
+   "points": 428414.0889814815,
+   "pointsPerDay": 42001,
+   "pool": "seat",
+   "poolShare": 0.03925950666814154
+  },
+  {
+   "address": "0x5cc89d2aecb66b7b571b224bea7d701e95c5a6cb",
+   "moniker": "",
+   "twitter": "",
+   "website": "",
+   "vStake": 42001,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 42001,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796144192,
+   "daysSinceJoin": 5.556712962962963,
+   "selfDeposits": [
+    {
+     "amount": 42001,
+     "timestamp": 1796144192
+    }
+   ],
+   "exitEvents": 0,
+   "points": 233387.5011574074,
+   "pointsPerDay": 42001,
+   "pool": "seat",
+   "poolShare": 0.021387434245530124
+  },
+  {
+   "address": "0xfe10ac715641135fc0d5bde24f1404f6b163821c",
+   "moniker": "ESER Validator",
+   "twitter": "",
+   "website": "",
+   "vStake": 42001,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 42001,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796159808,
+   "daysSinceJoin": 5.375972222222222,
+   "selfDeposits": [
+    {
+     "amount": 1,
+     "timestamp": 1796159808
+    },
+    {
+     "amount": 42000,
+     "timestamp": 1796265289
+    }
+   ],
+   "exitEvents": 0,
+   "points": 174520.72319444444,
+   "pointsPerDay": 42001,
+   "pool": "seat",
+   "poolShare": 0.015992932240557898
+  },
+  {
+   "address": "0x80f49656ba8640f213c803a307e6924b60f64c32",
+   "moniker": "GenLayer Foundation",
+   "twitter": "",
+   "website": "https://genlayer.foundation",
+   "vStake": 42000,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 42000,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1795705489,
+   "daysSinceJoin": 10.634293981481482,
+   "selfDeposits": [
+    {
+     "amount": 42000,
+     "timestamp": 1795705489
+    }
+   ],
+   "exitEvents": 0,
+   "points": 446640.34722222225,
+   "pointsPerDay": 42000,
+   "pool": "seat",
+   "poolShare": 0.040929745638663736
+  },
+  {
+   "address": "0x15bdd9ed404e8cf50f47f6352b71edbcde76c5e2",
+   "moniker": "Tecnodes",
+   "twitter": "tecnodesnetwork",
+   "website": "https://www.tecnodes.network",
+   "vStake": 42000,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 42000,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1795726188,
+   "daysSinceJoin": 10.394722222222223,
+   "selfDeposits": [
+    {
+     "amount": 42000,
+     "timestamp": 1795726188
+    }
+   ],
+   "exitEvents": 0,
+   "points": 436578.3333333334,
+   "pointsPerDay": 42000,
+   "pool": "seat",
+   "poolShare": 0.04000767115155964
+  },
+  {
+   "address": "0xed1fd29b658c9421bcd2fdcd2d10fa00889d52c3",
+   "moniker": "HusoNode",
+   "twitter": "husonode",
+   "website": "https://www.husonode.xyz/",
+   "vStake": 42000,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 42000,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1795726715,
+   "daysSinceJoin": 10.388622685185185,
+   "selfDeposits": [
+    {
+     "amount": 42000,
+     "timestamp": 1795726715
+    }
+   ],
+   "exitEvents": 0,
+   "points": 436322.15277777775,
+   "pointsPerDay": 42000,
+   "pool": "seat",
+   "poolShare": 0.039984194980985995
+  },
+  {
+   "address": "0x0299447d906155d394758988ddf4c4a54107b4e7",
+   "moniker": "BlackNodes",
+   "twitter": "",
+   "website": "",
+   "vStake": 42000,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 42000,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1795735690,
+   "daysSinceJoin": 10.28474537037037,
+   "selfDeposits": [
+    {
+     "amount": 42000,
+     "timestamp": 1795735690
+    }
+   ],
+   "exitEvents": 0,
+   "points": 431959.30555555556,
+   "pointsPerDay": 42000,
+   "pool": "seat",
+   "poolShare": 0.039584387332222325
+  },
+  {
+   "address": "0xa80b99e79cd5be707e15304c8bcddf5292ec7727",
+   "moniker": "Encapsulate",
+   "twitter": "encapHQ",
+   "website": "https://encapsulate.xyz",
+   "vStake": 42000,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 42000,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1795762694,
+   "daysSinceJoin": 9.972199074074075,
+   "selfDeposits": [
+    {
+     "amount": 42000,
+     "timestamp": 1795762694
+    }
+   ],
+   "exitEvents": 0,
+   "points": 418832.3611111111,
+   "pointsPerDay": 42000,
+   "pool": "seat",
+   "poolShare": 0.03838144518768593
+  },
+  {
+   "address": "0x0024774f3f02cadba6da3335df7b936d5761a2c5",
+   "moniker": "CroutonDigital",
+   "twitter": "@CroutonDigital",
+   "website": "https://crouton.digital",
+   "vStake": 42000,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 42000,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1795772010,
+   "daysSinceJoin": 9.864375,
+   "selfDeposits": [
+    {
+     "amount": 42000,
+     "timestamp": 1795772010
+    }
+   ],
+   "exitEvents": 0,
+   "points": 414303.75000000006,
+   "pointsPerDay": 42000,
+   "pool": "seat",
+   "poolShare": 0.03796644707560991
+  },
+  {
+   "address": "0xdd65b29dbdceccd01d437ba6fc0df579e4d5aab0",
+   "moniker": "Stakely",
+   "twitter": "Stakely_io",
+   "website": "https://stakely.io",
+   "vStake": 42000,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 42000,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1795772046,
+   "daysSinceJoin": 9.863958333333333,
+   "selfDeposits": [
+    {
+     "amount": 42000,
+     "timestamp": 1795772046
+    }
+   ],
+   "exitEvents": 0,
+   "points": 414286.25,
+   "pointsPerDay": 42000,
+   "pool": "seat",
+   "poolShare": 0.03796484339033352
+  },
+  {
+   "address": "0x0bee5fd3fbef70532a9fac75e7439f9815273e62",
+   "moniker": "PathrockNetwork",
+   "twitter": "@pathrock2",
+   "website": "https://pathrocknetwork.org/",
+   "vStake": 42000,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 42000,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1795773311,
+   "daysSinceJoin": 9.849317129629629,
+   "selfDeposits": [
+    {
+     "amount": 42000,
+     "timestamp": 1795773311
+    }
+   ],
+   "exitEvents": 0,
+   "points": 413671.31944444444,
+   "pointsPerDay": 42000,
+   "pool": "seat",
+   "poolShare": 0.03790849167159413
+  },
+  {
+   "address": "0xdf67a379a52e33730a3ee136a63586e52e323b5b",
+   "moniker": "Node.Monster",
+   "twitter": "@Nodemonste",
+   "website": "https://node.monster",
+   "vStake": 42000,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 42000,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1795787992,
+   "daysSinceJoin": 9.679398148148149,
+   "selfDeposits": [
+    {
+     "amount": 42000,
+     "timestamp": 1795787992
+    }
+   ],
+   "exitEvents": 0,
+   "points": 406534.72222222225,
+   "pointsPerDay": 42000,
+   "pool": "seat",
+   "poolShare": 0.03725449990652455
+  },
+  {
+   "address": "0x60d25091eb3c483b1fe06ab2d3e727ab0a86631e",
+   "moniker": "01node",
+   "twitter": "01node",
+   "website": "https://01node.com",
+   "vStake": 42000,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 42000,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1795795141,
+   "daysSinceJoin": 9.596655092592593,
+   "selfDeposits": [
+    {
+     "amount": 42000,
+     "timestamp": 1795795141
+    }
+   ],
+   "exitEvents": 0,
+   "points": 403059.51388888893,
+   "pointsPerDay": 42000,
+   "pool": "seat",
+   "poolShare": 0.03693603473872383
+  },
+  {
+   "address": "0xaa9fbcb12c2ef4d4e0c1cd3b9b4cd141e12ec3fa",
+   "moniker": "AuroraX Labs",
+   "twitter": "AuroraXnode",
+   "website": "https://auroravalidator.xyz/",
+   "vStake": 42000,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 42000,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1795811491,
+   "daysSinceJoin": 9.40741898148148,
+   "selfDeposits": [
+    {
+     "amount": 42000,
+     "timestamp": 1795811491
+    }
+   ],
+   "exitEvents": 0,
+   "points": 395111.5972222222,
+   "pointsPerDay": 42000,
+   "pool": "seat",
+   "poolShare": 0.03620769434236884
+  },
+  {
+   "address": "0xba32a0e406a6b69a2547b296b317d5184ff0775f",
+   "moniker": "Unity Nodes",
+   "twitter": "",
+   "website": "https://unitynodes.com",
+   "vStake": 42000,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 42000,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1795814256,
+   "daysSinceJoin": 9.375416666666666,
+   "selfDeposits": [
+    {
+     "amount": 42000,
+     "timestamp": 1795814256
+    }
+   ],
+   "exitEvents": 0,
+   "points": 393767.5,
+   "pointsPerDay": 42000,
+   "pool": "seat",
+   "poolShare": 0.03608452240378037
+  },
+  {
+   "address": "0x920f7892a4dfd1c4b8fdbce43b0ce43f9e3bfdc9",
+   "moniker": "Nansen",
+   "twitter": "",
+   "website": "",
+   "vStake": 42000,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 42000,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796031490,
+   "daysSinceJoin": 6.861134259259259,
+   "selfDeposits": [
+    {
+     "amount": 42000,
+     "timestamp": 1796031490
+    }
+   ],
+   "exitEvents": 0,
+   "points": 288167.6388888889,
+   "pointsPerDay": 42000,
+   "pool": "seat",
+   "poolShare": 0.02640743997798346
+  },
+  {
+   "address": "0x97295871438ab46718a15c6371435b2b10dff582",
+   "moniker": "FairStaking",
+   "twitter": "fairstaking",
+   "website": "https://fairstaking.com",
+   "vStake": 42000,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 42000,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796037949,
+   "daysSinceJoin": 6.786377314814815,
+   "selfDeposits": [
+    {
+     "amount": 42000,
+     "timestamp": 1796037949
+    }
+   ],
+   "exitEvents": 0,
+   "points": 285027.84722222225,
+   "pointsPerDay": 42000,
+   "pool": "seat",
+   "poolShare": 0.02611971211131332
+  },
+  {
+   "address": "0xd15ddf75a32a13c6d6a9ba1fd7b93b37a4f76843",
+   "moniker": "0xHub",
+   "twitter": "0xhubxyz",
+   "website": "https://0xhub.xyz",
+   "vStake": 42000,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 42000,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1795780120,
+   "daysSinceJoin": 9.77050925925926,
+   "selfDeposits": [
+    {
+     "amount": 99,
+     "timestamp": 1795780120
+    },
+    {
+     "amount": 41901,
+     "timestamp": 1796041370
+    }
+   ],
+   "exitEvents": 0,
+   "points": 283664.2100694444,
+   "pointsPerDay": 42000,
+   "pool": "seat",
+   "poolShare": 0.025994749549928642
+  },
+  {
+   "address": "0xd6dc11864e56d7a1e46873d8179198b5b258fb2a",
+   "moniker": "NodeStake",
+   "twitter": "",
+   "website": "https://nodestake.org",
+   "vStake": 42000,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 42000,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1795841408,
+   "daysSinceJoin": 9.061157407407407,
+   "selfDeposits": [
+    {
+     "amount": 1,
+     "timestamp": 1795841408
+    },
+    {
+     "amount": 100,
+     "timestamp": 1796046055
+    },
+    {
+     "amount": 41899,
+     "timestamp": 1796046203
+    }
+   ],
+   "exitEvents": 0,
+   "points": 281018.0277199074,
+   "pointsPerDay": 42000,
+   "pool": "seat",
+   "poolShare": 0.025752255625782147
+  },
+  {
+   "address": "0x8a818108f83b794f080ae0f3e2284094b8af756d",
+   "moniker": "BitCtrl",
+   "twitter": "@bitctrl_io",
+   "website": "www.bitctrl.io",
+   "vStake": 42000,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 42000,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796043913,
+   "daysSinceJoin": 6.717349537037037,
+   "selfDeposits": [
+    {
+     "amount": 10,
+     "timestamp": 1796043913
+    },
+    {
+     "amount": 39990,
+     "timestamp": 1796054253
+    },
+    {
+     "amount": 2000,
+     "timestamp": 1796054366
+    }
+   ],
+   "exitEvents": 0,
+   "points": 277100.87268518517,
+   "pointsPerDay": 42000,
+   "pool": "seat",
+   "poolShare": 0.02539329083409793
+  },
+  {
+   "address": "0xdf4e957a01263ea0eac26c32113c004cb6b1af26",
+   "moniker": "Validatrium",
+   "twitter": "https://x.com/validatrium",
+   "website": "https://validatrium.com/",
+   "vStake": 42000,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 42000,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796056942,
+   "daysSinceJoin": 6.566550925925926,
+   "selfDeposits": [
+    {
+     "amount": 42000,
+     "timestamp": 1796056942
+    }
+   ],
+   "exitEvents": 0,
+   "points": 275795.1388888889,
+   "pointsPerDay": 42000,
+   "pool": "seat",
+   "poolShare": 0.025273634487584243
+  },
+  {
+   "address": "0xb127bfff2b05874c7170d2c01759f0fd5d22d027",
+   "moniker": "globalneturion",
+   "twitter": "",
+   "website": "https://www.neturionglobal.com",
+   "vStake": 42000,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 42000,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796070388,
+   "daysSinceJoin": 6.410925925925926,
+   "selfDeposits": [
+    {
+     "amount": 42000,
+     "timestamp": 1796070388
+    }
+   ],
+   "exitEvents": 0,
+   "points": 269258.8888888889,
+   "pointsPerDay": 42000,
+   "pool": "seat",
+   "poolShare": 0.02467465803685708
+  },
+  {
+   "address": "0xe4e644f82a63d0691cddc94ce72c53d567cdff86",
+   "moniker": "",
+   "twitter": "",
+   "website": "",
+   "vStake": 1597.99995496211,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 1597.99995496211,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796188088,
+   "daysSinceJoin": 5.048657407407408,
+   "selfDeposits": [
+    {
+     "amount": 1e-18,
+     "timestamp": 1796188088
+    },
+    {
+     "amount": 51,
+     "timestamp": 1796205572
+    },
+    {
+     "amount": 1546.99995496211,
+     "timestamp": 1796462199
+    }
+   ],
+   "exitEvents": 0,
+   "points": 3149.4512002277,
+   "pointsPerDay": 1597.99995496211,
+   "pool": "draw",
+   "poolShare": 0.2686758040675196
+  },
+  {
+   "address": "0xd9998761313528c7abc79b6d2c08f098b34e6c09",
+   "moniker": "BoyGau",
+   "twitter": "boygau",
+   "website": "https://boygau.top/",
+   "vStake": 500,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 500,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796573201,
+   "daysSinceJoin": 0.5913310185185185,
+   "selfDeposits": [
+    {
+     "amount": 500,
+     "timestamp": 1796573201
+    }
+   ],
+   "exitEvents": 0,
+   "points": 295.6655092592593,
+   "pointsPerDay": 500,
+   "pool": "draw",
+   "poolShare": 0.025222860550917856
+  },
+  {
+   "address": "0xb74b0cf375e7b5f5653fa2d5e4953f81acb6ed5e",
+   "moniker": "AirdropGucci",
+   "twitter": "",
+   "website": "",
+   "vStake": 300,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 300,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796346003,
+   "daysSinceJoin": 3.2209375,
+   "selfDeposits": [
+    {
+     "amount": 300,
+     "timestamp": 1796346003
+    }
+   ],
+   "exitEvents": 0,
+   "points": 966.2812499999999,
+   "pointsPerDay": 300,
+   "pool": "draw",
+   "poolShare": 0.0824322636846534
+  },
+  {
+   "address": "0xa597fe6923ae990f9d551bf1bf5ffb62b13e064b",
+   "moniker": "C_Nuggets",
+   "twitter": "",
+   "website": "",
+   "vStake": 100,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 100,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796564808,
+   "daysSinceJoin": 0.6884722222222223,
+   "selfDeposits": [
+    {
+     "amount": 100,
+     "timestamp": 1796564808
+    }
+   ],
+   "exitEvents": 0,
+   "points": 68.84722222222223,
+   "pointsPerDay": 100,
+   "pool": "draw",
+   "poolShare": 0.005873271758277574
+  },
+  {
+   "address": "0x042e6ddcc66bf5d5e276e38457599fbf985873b2",
+   "moniker": "",
+   "twitter": "",
+   "website": "",
+   "vStake": 98,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 98,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1795936684,
+   "daysSinceJoin": 7.958425925925926,
+   "selfDeposits": [
+    {
+     "amount": 98,
+     "timestamp": 1795936684
+    }
+   ],
+   "exitEvents": 0,
+   "points": 779.9257407407408,
+   "pointsPerDay": 98,
+   "pool": "draw",
+   "poolShare": 0.06653450464364219
+  },
+  {
+   "address": "0xdcd4a26c93c3847b4c07ce8918ecfc967fa14933",
+   "moniker": "TeoViTeoVi",
+   "twitter": "diszell2008",
+   "website": "",
+   "vStake": 98,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 98,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796215772,
+   "daysSinceJoin": 4.72824074074074,
+   "selfDeposits": [
+    {
+     "amount": 98,
+     "timestamp": 1796215772
+    }
+   ],
+   "exitEvents": 0,
+   "points": 463.36759259259253,
+   "pointsPerDay": 98,
+   "pool": "draw",
+   "poolShare": 0.0395293187935869
+  },
+  {
+   "address": "0x654b198439144fda9abf9dfdc4a133a283cd5038",
+   "moniker": "StardustStaking",
+   "twitter": "@StardustStaking",
+   "website": "https://starduststaking.com",
+   "vStake": 95,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 95,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796229371,
+   "daysSinceJoin": 4.570844907407407,
+   "selfDeposits": [
+    {
+     "amount": 95,
+     "timestamp": 1796229371
+    }
+   ],
+   "exitEvents": 0,
+   "points": 434.23026620370365,
+   "pointsPerDay": 95,
+   "pool": "draw",
+   "poolShare": 0.037043649355258564
+  },
+  {
+   "address": "0xa919f27a1ca5ebeb708b532248986dc983718567",
+   "moniker": "MagicBean Nodes",
+   "twitter": "",
+   "website": "`https://magicbean.network`",
+   "vStake": 90,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 90,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796216390,
+   "daysSinceJoin": 4.721087962962963,
+   "selfDeposits": [
+    {
+     "amount": 90,
+     "timestamp": 1796216390
+    }
+   ],
+   "exitEvents": 0,
+   "points": 424.89791666666673,
+   "pointsPerDay": 90,
+   "pool": "draw",
+   "poolShare": 0.03624751810689337
+  },
+  {
+   "address": "0x6cadf06de58eb90b19a934e19f60f208918aa85d",
+   "moniker": "",
+   "twitter": "",
+   "website": "",
+   "vStake": 90,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 90,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796556267,
+   "daysSinceJoin": 0.7873263888888888,
+   "selfDeposits": [
+    {
+     "amount": 90,
+     "timestamp": 1796556267
+    }
+   ],
+   "exitEvents": 0,
+   "points": 70.859375,
+   "pointsPerDay": 90,
+   "pool": "draw",
+   "poolShare": 0.006044926034247004
+  },
+  {
+   "address": "0xf13a25692f43f3cd9920eb5900885b75cfd15ca8",
+   "moniker": "1322aman",
+   "twitter": "1322aman",
+   "website": "",
+   "vStake": 90,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 90,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796623051,
+   "daysSinceJoin": 0.014363425925925925,
+   "selfDeposits": [
+    {
+     "amount": 90,
+     "timestamp": 1796623051
+    }
+   ],
+   "exitEvents": 0,
+   "points": 1.2927083333333333,
+   "pointsPerDay": 90,
+   "pool": "draw",
+   "poolShare": 0.00011027935624403574
+  },
+  {
+   "address": "0x6f5dcbb93f502e20753cf3d0ed816d45578a971a",
+   "moniker": "",
+   "twitter": "",
+   "website": "",
+   "vStake": 88,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 88,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796197351,
+   "daysSinceJoin": 4.941446759259259,
+   "selfDeposits": [
+    {
+     "amount": 88,
+     "timestamp": 1796197351
+    }
+   ],
+   "exitEvents": 0,
+   "points": 434.8473148148148,
+   "pointsPerDay": 88,
+   "pool": "draw",
+   "poolShare": 0.037096289012519185
+  },
+  {
+   "address": "0x07038e4e3e64989ddf18f6b674950a484980344b",
+   "moniker": "SunsetSwagger",
+   "twitter": "",
+   "website": "",
+   "vStake": 81,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 81,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796367791,
+   "daysSinceJoin": 2.9687615740740743,
+   "selfDeposits": [
+    {
+     "amount": 1,
+     "timestamp": 1796367791
+    },
+    {
+     "amount": 80,
+     "timestamp": 1796370300
+    }
+   ],
+   "exitEvents": 0,
+   "points": 238.14653935185186,
+   "pointsPerDay": 81,
+   "pool": "draw",
+   "poolShare": 0.020315988049483046
+  },
+  {
+   "address": "0x0a5f711ca1c1cf104a3c6eb1e1b851bd3fd789f9",
+   "moniker": "BitNordic",
+   "twitter": "BitNordic",
+   "website": "https://bitnordic.com",
+   "vStake": 80,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 80,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796240033,
+   "daysSinceJoin": 4.447442129629629,
+   "selfDeposits": [
+    {
+     "amount": 80,
+     "timestamp": 1796240033
+    }
+   ],
+   "exitEvents": 0,
+   "points": 355.79537037037034,
+   "pointsPerDay": 80,
+   "pool": "draw",
+   "poolShare": 0.030352464966229332
+  },
+  {
+   "address": "0xcdd081ce972374cc53428750c2e989ccde9b753e",
+   "moniker": "StakeUp",
+   "twitter": "stakeup_tech",
+   "website": "https://stakeup.tech",
+   "vStake": 75,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 75,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796408311,
+   "daysSinceJoin": 2.4997800925925926,
+   "selfDeposits": [
+    {
+     "amount": 75,
+     "timestamp": 1796408311
+    }
+   ],
+   "exitEvents": 0,
+   "points": 187.48350694444446,
+   "pointsPerDay": 75,
+   "pool": "draw",
+   "poolShare": 0.015993987134664978
+  },
+  {
+   "address": "0x1c1ddf095d123ad44d8483c0faa91dc1dfc0b1ee",
+   "moniker": "TurboTranquil",
+   "twitter": "",
+   "website": "",
+   "vStake": 66,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 66,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796368410,
+   "daysSinceJoin": 2.961597222222222,
+   "selfDeposits": [
+    {
+     "amount": 1,
+     "timestamp": 1796368410
+    },
+    {
+     "amount": 65,
+     "timestamp": 1796370472
+    }
+   ],
+   "exitEvents": 0,
+   "points": 193.91414351851853,
+   "pointsPerDay": 66,
+   "pool": "draw",
+   "poolShare": 0.016542576822951127
+  },
+  {
+   "address": "0xfe712cccfd767ec84e2908b6d646a744257d8fc3",
+   "moniker": "ElectricEase",
+   "twitter": "",
+   "website": "",
+   "vStake": 64,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 64,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796350701,
+   "daysSinceJoin": 3.1665625,
+   "selfDeposits": [
+    {
+     "amount": 1,
+     "timestamp": 1796350701
+    },
+    {
+     "amount": 63,
+     "timestamp": 1796370171
+    }
+   ],
+   "exitEvents": 0,
+   "points": 188.463125,
+   "pointsPerDay": 64,
+   "pool": "draw",
+   "poolShare": 0.016077557144810368
+  },
+  {
+   "address": "0x8351009144ad05e85cb4eeea80aa2563956c05af",
+   "moniker": "CosmicCalm",
+   "twitter": "",
+   "website": "",
+   "vStake": 62,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 62,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796367992,
+   "daysSinceJoin": 2.966435185185185,
+   "selfDeposits": [
+    {
+     "amount": 1,
+     "timestamp": 1796367992
+    },
+    {
+     "amount": 61,
+     "timestamp": 1796370357
+    }
+   ],
+   "exitEvents": 0,
+   "points": 182.2492476851852,
+   "pointsPerDay": 62,
+   "pool": "draw",
+   "poolShare": 0.015547458922042515
+  },
+  {
+   "address": "0x3d3438dc031037125a54431f4d298388ffb447ae",
+   "moniker": "PixelParade",
+   "twitter": "",
+   "website": "",
+   "vStake": 60,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 60,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796350368,
+   "daysSinceJoin": 3.1704166666666667,
+   "selfDeposits": [
+    {
+     "amount": 1,
+     "timestamp": 1796350368
+    },
+    {
+     "amount": 59,
+     "timestamp": 1796370014
+    }
+   ],
+   "exitEvents": 0,
+   "points": 176.8093287037037,
+   "pointsPerDay": 60,
+   "pool": "draw",
+   "poolShare": 0.015083386131739865
+  },
+  {
+   "address": "0x5291f34b082557c83779577ad02e804d9bf5170e",
+   "moniker": "PrismPayout",
+   "twitter": "",
+   "website": "",
+   "vStake": 58,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 58,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796368633,
+   "daysSinceJoin": 2.9590162037037038,
+   "selfDeposits": [
+    {
+     "amount": 1,
+     "timestamp": 1796368633
+    },
+    {
+     "amount": 57,
+     "timestamp": 1796370529
+    }
+   ],
+   "exitEvents": 0,
+   "points": 170.3721064814815,
+   "pointsPerDay": 58,
+   "pool": "draw",
+   "poolShare": 0.014534234629918909
+  },
+  {
+   "address": "0x0b90d56a4fcfbd7f1400cdd6a138ae7bbd090f69",
+   "moniker": "QuietQuasar",
+   "twitter": "",
+   "website": "",
+   "vStake": 56,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 56,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796367546,
+   "daysSinceJoin": 2.971597222222222,
+   "selfDeposits": [
+    {
+     "amount": 1,
+     "timestamp": 1796367546
+    },
+    {
+     "amount": 55,
+     "timestamp": 1796370256
+    }
+   ],
+   "exitEvents": 0,
+   "points": 164.6843287037037,
+   "pointsPerDay": 56,
+   "pool": "draw",
+   "poolShare": 0.01404901731088525
+  },
+  {
+   "address": "0x94d3b540d0cd70ab63abe60b3d4f9f6c98108615",
+   "moniker": "GlitchGlamour",
+   "twitter": "",
+   "website": "",
+   "vStake": 54,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 54,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796368208,
+   "daysSinceJoin": 2.963935185185185,
+   "selfDeposits": [
+    {
+     "amount": 1,
+     "timestamp": 1796368208
+    },
+    {
+     "amount": 53,
+     "timestamp": 1796370422
+    }
+   ],
+   "exitEvents": 0,
+   "points": 158.694375,
+   "pointsPerDay": 54,
+   "pool": "draw",
+   "poolShare": 0.013538021735670924
+  },
+  {
+   "address": "0x219f3952943a5e9726d5e00c1cde57239308799c",
+   "moniker": "GoldenGambit",
+   "twitter": "",
+   "website": "",
+   "vStake": 52,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 52,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796350618,
+   "daysSinceJoin": 3.167523148148148,
+   "selfDeposits": [
+    {
+     "amount": 1,
+     "timestamp": 1796350618
+    },
+    {
+     "amount": 51,
+     "timestamp": 1796370058
+    }
+   ],
+   "exitEvents": 0,
+   "points": 153.2362037037037,
+   "pointsPerDay": 52,
+   "pool": "draw",
+   "poolShare": 0.013072391862864942
+  },
+  {
+   "address": "0x0ff444c2316222e30d1390207e0b40a5a4889637",
+   "moniker": "dropper7",
+   "twitter": "",
+   "website": "",
+   "vStake": 50,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 50,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796106214,
+   "daysSinceJoin": 5.996273148148148,
+   "selfDeposits": [
+    {
+     "amount": 50,
+     "timestamp": 1796106214
+    }
+   ],
+   "exitEvents": 0,
+   "points": 299.8136574074074,
+   "pointsPerDay": 50,
+   "pool": "draw",
+   "poolShare": 0.02557673396194715
+  },
+  {
+   "address": "0x0b4783d1da84d6156b03b289760e0db2c72b704f",
+   "moniker": "tumhi4",
+   "twitter": "",
+   "website": "",
+   "vStake": 50,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 50,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796231251,
+   "daysSinceJoin": 4.549085648148148,
+   "selfDeposits": [
+    {
+     "amount": 50,
+     "timestamp": 1796231251
+    }
+   ],
+   "exitEvents": 0,
+   "points": 227.45428240740742,
+   "pointsPerDay": 50,
+   "pool": "draw",
+   "poolShare": 0.019403844774604734
+  },
+  {
+   "address": "0x74ba5d8a0dc03c48bc2dd102c716816d400adf7f",
+   "moniker": "ForeignRiches Capital | II",
+   "twitter": "",
+   "website": "https://foreignriches.com/validators/",
+   "vStake": 50,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 50,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796237254,
+   "daysSinceJoin": 4.479606481481482,
+   "selfDeposits": [
+    {
+     "amount": 50,
+     "timestamp": 1796237254
+    }
+   ],
+   "exitEvents": 0,
+   "points": 223.98032407407408,
+   "pointsPerDay": 50,
+   "pool": "draw",
+   "poolShare": 0.01910748566656778
+  },
+  {
+   "address": "0xcfe4746e7ff2ce86d944220b3765b510a5114b62",
+   "moniker": "BreezyBillion",
+   "twitter": "",
+   "website": "",
+   "vStake": 50,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 50,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796368738,
+   "daysSinceJoin": 2.957800925925926,
+   "selfDeposits": [
+    {
+     "amount": 1,
+     "timestamp": 1796368738
+    },
+    {
+     "amount": 49,
+     "timestamp": 1796370551
+    }
+   ],
+   "exitEvents": 0,
+   "points": 146.8618402777778,
+   "pointsPerDay": 50,
+   "pool": "draw",
+   "poolShare": 0.01252860276755989
+  },
+  {
+   "address": "0x3d680b3b5d2538ed1ec8dc52016ac7f049ca38f4",
+   "moniker": "Cypher Networks",
+   "twitter": "CypherInfra",
+   "website": "https://cyphernetworks.xyz",
+   "vStake": 50,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 50,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796442214,
+   "daysSinceJoin": 2.107384259259259,
+   "selfDeposits": [
+    {
+     "amount": 50,
+     "timestamp": 1796442214
+    }
+   ],
+   "exitEvents": 0,
+   "points": 105.36921296296296,
+   "pointsPerDay": 50,
+   "pool": "draw",
+   "poolShare": 0.008988917819948759
+  },
+  {
+   "address": "0xf5c69f632523e253f424690497b9507fcfa2fc63",
+   "moniker": "SoftSpiral",
+   "twitter": "",
+   "website": "",
+   "vStake": 48,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 48,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796368542,
+   "daysSinceJoin": 2.9600694444444446,
+   "selfDeposits": [
+    {
+     "amount": 1,
+     "timestamp": 1796368542
+    },
+    {
+     "amount": 47,
+     "timestamp": 1796370508
+    }
+   ],
+   "exitEvents": 0,
+   "points": 141.01386574074075,
+   "pointsPerDay": 48,
+   "pool": "draw",
+   "poolShare": 0.012029719260239246
+  },
+  {
+   "address": "0x04733ef3f28814ad6acf3391d9e1177e45b85511",
+   "moniker": "FreshFrequency",
+   "twitter": "",
+   "website": "",
+   "vStake": 46,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 46,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796367905,
+   "daysSinceJoin": 2.96744212962963,
+   "selfDeposits": [
+    {
+     "amount": 1,
+     "timestamp": 1796367905
+    },
+    {
+     "amount": 45,
+     "timestamp": 1796370336
+    }
+   ],
+   "exitEvents": 0,
+   "points": 135.23619212962961,
+   "pointsPerDay": 46,
+   "pool": "draw",
+   "poolShare": 0.01153683303834994
+  },
+  {
+   "address": "0x16dbe88732c45cc1ba00a0152ba7acab2e16c25e",
+   "moniker": "VelvetVelocity",
+   "twitter": "",
+   "website": "",
+   "vStake": 44,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 44,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796349873,
+   "daysSinceJoin": 3.1761458333333334,
+   "selfDeposits": [
+    {
+     "amount": 1,
+     "timestamp": 1796349873
+    },
+    {
+     "amount": 43,
+     "timestamp": 1796369897
+    }
+   ],
+   "exitEvents": 0,
+   "points": 129.78476851851852,
+   "pointsPerDay": 44,
+   "pool": "draw",
+   "poolShare": 0.011071778802258889
+  },
+  {
+   "address": "0xdb7929e8ded0e78fe68f3e52ff663bff94723c52",
+   "moniker": "WeekendWhale",
+   "twitter": "",
+   "website": "",
+   "vStake": 42,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 42,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796350743,
+   "daysSinceJoin": 3.166076388888889,
+   "selfDeposits": [
+    {
+     "amount": 1,
+     "timestamp": 1796350743
+    },
+    {
+     "amount": 41,
+     "timestamp": 1796370193
+    }
+   ],
+   "exitEvents": 0,
+   "points": 123.74546296296295,
+   "pointsPerDay": 42,
+   "pool": "draw",
+   "poolShare": 0.01055657308132852
+  },
+  {
+   "address": "0xf306b766cadd69df4864a5c590d9af119a7be275",
+   "moniker": "OceanOddity",
+   "twitter": "",
+   "website": "",
+   "vStake": 40,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 40,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796368304,
+   "daysSinceJoin": 2.962824074074074,
+   "selfDeposits": [
+    {
+     "amount": 1,
+     "timestamp": 1796368304
+    },
+    {
+     "amount": 39,
+     "timestamp": 1796370443
+    }
+   ],
+   "exitEvents": 0,
+   "points": 117.54744212962963,
+   "pointsPerDay": 40,
+   "pool": "draw",
+   "poolShare": 0.010027827555472246
+  },
+  {
+   "address": "0xe17137a1d9cdf48cde9224b7ced276727058b236",
+   "moniker": "SilverSwerve",
+   "twitter": "",
+   "website": "",
+   "vStake": 38,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 38,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796350660,
+   "daysSinceJoin": 3.167037037037037,
+   "selfDeposits": [
+    {
+     "amount": 1,
+     "timestamp": 1796350660
+    },
+    {
+     "amount": 37,
+     "timestamp": 1796370137
+    }
+   ],
+   "exitEvents": 0,
+   "points": 112.0065625,
+   "pointsPerDay": 38,
+   "pool": "draw",
+   "poolShare": 0.009555141936585866
+  },
+  {
+   "address": "0x1af11d3a71cd0f5542a3a8943d579493fc62cd4b",
+   "moniker": "PlatinumPlay",
+   "twitter": "",
+   "website": "",
+   "vStake": 36,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 36,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796368078,
+   "daysSinceJoin": 2.9654398148148147,
+   "selfDeposits": [
+    {
+     "amount": 1,
+     "timestamp": 1796368078
+    },
+    {
+     "amount": 35,
+     "timestamp": 1796370379
+    }
+   ],
+   "exitEvents": 0,
+   "points": 105.82371527777777,
+   "pointsPerDay": 36,
+   "pool": "draw",
+   "poolShare": 0.00902769085281067
+  },
+  {
+   "address": "0xa4d8e726ba2cfb779189936e87b701c32e876211",
+   "moniker": "SideQuestSage",
+   "twitter": "",
+   "website": "",
+   "vStake": 35,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 35,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796425576,
+   "daysSinceJoin": 2.2999537037037037,
+   "selfDeposits": [
+    {
+     "amount": 1,
+     "timestamp": 1796425576
+    },
+    {
+     "amount": 34,
+     "timestamp": 1796426701
+    }
+   ],
+   "exitEvents": 0,
+   "points": 80.0556712962963,
+   "pointsPerDay": 35,
+   "pool": "draw",
+   "poolShare": 0.006829450748162851
+  },
+  {
+   "address": "0x283e5a25b41fe23f113dcfb11700976436f34d14",
+   "moniker": "LucidLuxe",
+   "twitter": "",
+   "website": "",
+   "vStake": 34,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 34,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796367640,
+   "daysSinceJoin": 2.9705092592592592,
+   "selfDeposits": [
+    {
+     "amount": 1,
+     "timestamp": 1796367640
+    },
+    {
+     "amount": 33,
+     "timestamp": 1796370279
+    }
+   ],
+   "exitEvents": 0,
+   "points": 99.98936342592592,
+   "pointsPerDay": 34,
+   "pool": "draw",
+   "poolShare": 0.008529969479989977
+  },
+  {
+   "address": "0xfd2057d686d53cb8bfd4527cf31559ef9d320ebf",
+   "moniker": "SatinSignal",
+   "twitter": "",
+   "website": "",
+   "vStake": 32,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 32,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796350232,
+   "daysSinceJoin": 3.171990740740741,
+   "selfDeposits": [
+    {
+     "amount": 1,
+     "timestamp": 1796350232
+    },
+    {
+     "amount": 31,
+     "timestamp": 1796369969
+    }
+   ],
+   "exitEvents": 0,
+   "points": 94.4221412037037,
+   "pointsPerDay": 32,
+   "pool": "draw",
+   "poolShare": 0.00805503660696436
+  },
+  {
+   "address": "0x9a7652889489360218f5270024b84cbade380c4a",
+   "moniker": "CherryCircuit",
+   "twitter": "",
+   "website": "",
+   "vStake": 30,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 30,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796367301,
+   "daysSinceJoin": 2.97443287037037,
+   "selfDeposits": [
+    {
+     "amount": 1,
+     "timestamp": 1796367301
+    },
+    {
+     "amount": 29,
+     "timestamp": 1796370214
+    }
+   ],
+   "exitEvents": 0,
+   "points": 88.25524305555555,
+   "pointsPerDay": 30,
+   "pool": "draw",
+   "poolShare": 0.007528946119060813
+  },
+  {
+   "address": "0x15e1fca2a47713922f5c2289a564205eda658e70",
+   "moniker": "MidnightMoxie",
+   "twitter": "",
+   "website": "",
+   "vStake": 28,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 28,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796350553,
+   "daysSinceJoin": 3.168275462962963,
+   "selfDeposits": [
+    {
+     "amount": 1,
+     "timestamp": 1796350553
+    },
+    {
+     "amount": 27,
+     "timestamp": 1796370036
+    }
+   ],
+   "exitEvents": 0,
+   "points": 82.62327546296297,
+   "pointsPerDay": 28,
+   "pool": "draw",
+   "poolShare": 0.007048489898207915
+  },
+  {
+   "address": "0x314d25b51c93c1ca685e08f6f5460f92e8740ba1",
+   "moniker": "MainCharacterMint",
+   "twitter": "",
+   "website": "",
+   "vStake": 21,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 21,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796425616,
+   "daysSinceJoin": 2.299490740740741,
+   "selfDeposits": [
+    {
+     "amount": 1,
+     "timestamp": 1796425616
+    },
+    {
+     "amount": 20,
+     "timestamp": 1796426745
+    }
+   ],
+   "exitEvents": 0,
+   "points": 48.02796296296297,
+   "pointsPerDay": 21,
+   "pool": "draw",
+   "poolShare": 0.004097206384993738
+  },
+  {
+   "address": "0x3ac6896e15d2f4ecc04393f9200d14ee573156ec",
+   "moniker": "gyurand",
+   "twitter": "",
+   "website": "",
+   "vStake": 10,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 10,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796254261,
+   "daysSinceJoin": 4.282766203703703,
+   "selfDeposits": [
+    {
+     "amount": 10,
+     "timestamp": 1796254261
+    }
+   ],
+   "exitEvents": 0,
+   "points": 42.82766203703703,
+   "pointsPerDay": 10,
+   "pool": "draw",
+   "poolShare": 0.003653575115976075
+  },
+  {
+   "address": "0x05c4e87d6db48a1a80fed26dff83e5a0c6ec94bc",
+   "moniker": "2xStake",
+   "twitter": "2xStake",
+   "website": "https://2xstake.com",
+   "vStake": 5,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 5,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796213670,
+   "daysSinceJoin": 4.752569444444444,
+   "selfDeposits": [
+    {
+     "amount": 5,
+     "timestamp": 1796213670
+    }
+   ],
+   "exitEvents": 0,
+   "points": 23.76284722222222,
+   "pointsPerDay": 5,
+   "pool": "draw",
+   "poolShare": 0.002027179238053471
+  },
+  {
+   "address": "0xd8973e4101092cd2d6a890ff0381351317569117",
+   "moniker": "Moniker1",
+   "twitter": "",
+   "website": "",
+   "vStake": 2,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 2,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796347179,
+   "daysSinceJoin": 3.2073263888888888,
+   "selfDeposits": [
+    {
+     "amount": 2,
+     "timestamp": 1796347179
+    }
+   ],
+   "exitEvents": 0,
+   "points": 6.4146527777777775,
+   "pointsPerDay": 2,
+   "pool": "draw",
+   "poolShare": 0.0005472261303044762
+  },
+  {
+   "address": "0x308e6dab18fb508d2fbda3ca94a8661993f617c4",
+   "moniker": "",
+   "twitter": "",
+   "website": "",
+   "vStake": 1,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 1,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1795773243,
+   "daysSinceJoin": 9.850104166666666,
+   "selfDeposits": [
+    {
+     "amount": 1,
+     "timestamp": 1795773243
+    }
+   ],
+   "exitEvents": 0,
+   "points": 9.850104166666666,
+   "pointsPerDay": 1,
+   "pool": "draw",
+   "poolShare": 0.0008403002583233089
+  },
+  {
+   "address": "0xfd24f8a2374ee17c771ab5cbadbcf03776bd1f04",
+   "moniker": "Gaucon Validator",
+   "twitter": "",
+   "website": "https://bearbaba.github.io/gaucon-validator/",
+   "vStake": 1,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 1,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796054395,
+   "daysSinceJoin": 6.596030092592593,
+   "selfDeposits": [
+    {
+     "amount": 1,
+     "timestamp": 1796054395
+    }
+   ],
+   "exitEvents": 0,
+   "points": 6.596030092592593,
+   "pointsPerDay": 1,
+   "pool": "draw",
+   "poolShare": 0.000562699205706932
+  },
+  {
+   "address": "0x93028e74fca05121a7dcb8b6a59e22b6fcc01708",
+   "moniker": "AlxVoy ⚡ ANODE.TEAM",
+   "twitter": "AnodeTeam",
+   "website": "https://anode.team",
+   "vStake": 1,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 1,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796310237,
+   "daysSinceJoin": 3.634895833333333,
+   "selfDeposits": [
+    {
+     "amount": 1,
+     "timestamp": 1796310237
+    }
+   ],
+   "exitEvents": 0,
+   "points": 3.634895833333333,
+   "pointsPerDay": 1,
+   "pool": "draw",
+   "poolShare": 0.00031008848800448245
+  },
+  {
+   "address": "0x934fc72b0ad9fa97d28cbbbcb377fc559ea9c2a4",
+   "moniker": "Payday",
+   "twitter": "",
+   "website": "",
+   "vStake": 1,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 1,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796349160,
+   "daysSinceJoin": 3.1843981481481483,
+   "selfDeposits": [
+    {
+     "amount": 1,
+     "timestamp": 1796349160
+    }
+   ],
+   "exitEvents": 0,
+   "points": 3.1843981481481483,
+   "pointsPerDay": 1,
+   "pool": "draw",
+   "poolShare": 0.00027165708516549414
+  },
+  {
+   "address": "0xe7555f94fa780c740abb0eb07db122e286632d85",
+   "moniker": "UTSA",
+   "twitter": "lesnik13utsa",
+   "website": "https://utsa.tech/",
+   "vStake": 1,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 1,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796417771,
+   "daysSinceJoin": 2.3902893518518518,
+   "selfDeposits": [
+    {
+     "amount": 1,
+     "timestamp": 1796417771
+    }
+   ],
+   "exitEvents": 0,
+   "points": 2.3902893518518518,
+   "pointsPerDay": 1,
+   "pool": "draw",
+   "poolShare": 0.00020391264151557438
+  },
+  {
+   "address": "0x84aa986fa562ac12d6366fbcf42dfdcd31a00d3e",
+   "moniker": "",
+   "twitter": "",
+   "website": "",
+   "vStake": 1,
+   "vDeposit": 0,
+   "vWithdrawal": 0,
+   "dStake": 0,
+   "self": 1,
+   "delegated": 0,
+   "delegators": 0,
+   "banned": false,
+   "ePrimed": 0,
+   "joinedAt": 1796456834,
+   "daysSinceJoin": 1.9381712962962963,
+   "selfDeposits": [
+    {
+     "amount": 1,
+     "timestamp": 1796456834
+    }
+   ],
+   "exitEvents": 0,
+   "points": 1.9381712962962963,
+   "pointsPerDay": 1,
+   "pool": "draw",
+   "poolShare": 0.0001653430068754028
+  }
+ ]
+}

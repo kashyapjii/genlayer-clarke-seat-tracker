@@ -1,0 +1,76 @@
+[
+ {
+  "name": "operator",
+  "type": "function",
+  "stateMutability": "view",
+  "inputs": [],
+  "outputs": [
+   {
+    "name": "",
+    "type": "address"
+   }
+  ]
+ },
+ {
+  "name": "owner",
+  "type": "function",
+  "stateMutability": "view",
+  "inputs": [],
+  "outputs": [
+   {
+    "name": "",
+    "type": "address"
+   }
+  ]
+ },
+ {
+  "name": "getIdentity",
+  "type": "function",
+  "stateMutability": "view",
+  "inputs": [],
+  "outputs": [
+   {
+    "name": "",
+    "type": "tuple",
+    "components": [
+     {
+      "name": "moniker",
+      "type": "string"
+     },
+     {
+      "name": "logoUri",
+      "type": "string"
+     },
+     {
+      "name": "website",
+      "type": "string"
+     },
+     {
+      "name": "description",
+      "type": "string"
+     },
+     {
+      "name": "email",
+      "type": "string"
+     },
+     {
+      "name": "twitter",
+      "type": "string"
+     },
+     {
+      "name": "telegram",
+      "type": "string"
+     },
+     {
+      "name": "github",
+      "type": "string"
+     },
+     {
+      "name": "extraCid",
+      "type": "bytes"
+     }
+    ]
+   }
+  ]
+ }
+]

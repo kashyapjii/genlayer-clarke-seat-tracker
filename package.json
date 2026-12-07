@@ -1,0 +1,16 @@
+{
+  "name": "genlayer-clarke-seat-tracker",
+  "version": "1.0.0",
+  "description": "Pre-mainnet seat economics dashboard for GenLayer Testnet Clarke",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "fetch": "node scripts/fetch-clarke.mjs",
+    "test": "node --test test/*.test.mjs",
+    "serve": "npx --yes http-server site -p 8080"
+  },
+  "dependencies": {
+    "viem": "2.37.2"
+  },
+  "engines": { "node": ">=20" }
+}
